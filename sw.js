@@ -2,7 +2,7 @@
 // PREFIX must be unique per app: all apps on one github.io address share the same cache storage,
 // so this file may only ever delete caches that start with its own PREFIX.
 const PREFIX = "aag-accounts-";
-const VERSION = PREFIX + "5";
+const VERSION = PREFIX + "6";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 // cache:"reload" skips the browser's HTTP cache, so a new version never stores old files.
 self.addEventListener("install", e => {
